@@ -200,6 +200,24 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -265,14 +283,14 @@
 </section>
 <div class="wrap twocol">
 <article>
-<section class="section" style="padding-top:0;"><div class="wrap"><div class="content-card">
+<section class="section" style="padding-top:0;" data-dispatch-trim-previous data-dispatch-edge="end"><div class="wrap"><div class="content-card">
 <h2>The Statham area we serve</h2>
 <p>Statham is about 13 miles west of Athens on University Parkway (GA-316). Real landmarks in the area include the Statham House and the former Statham High School, both marked by Georgia historical markers. Statham is named for Charles Statham, a University of Georgia official. It grew from 172 residents in 1900 to 2,813 in 2020.</p><p>Today the area is a small-town core of older homes near the school campuses, plus a large share of housing built during the 1990s and 2000s.</p>
 <p>The pattern we see most in Statham is aging water heaters and original fixtures in 1990s-era homes, alongside older supply and drain lines near the town center. So a Statham call starts with the home's build decade, since a 30-year-old water heater and a 1930s drain line fail in very different ways.</p><p>Parts of Statham worth knowing include the older streets around Broad Street and Jefferson Street, where Statham Elementary and Bear Creek Middle School sit, plus newer lots on the town's edges.</p>
 </div></div></section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
-<section class="section" style="padding-top:0;">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-trim-top><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
+<section class="section" style="padding-top:0;" data-dispatch-edge="start">
 <div class="wrap">
 <div class="content-card">
 <h2>What Statham's geology means for plumbing</h2>

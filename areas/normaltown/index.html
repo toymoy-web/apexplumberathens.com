@@ -192,6 +192,24 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -255,13 +273,13 @@
 </section>
 <div class="wrap twocol">
 <article>
-<section class="section" style="padding-top:0;"><div class="wrap"><div class="content-card">
+<section class="section" style="padding-top:0;" data-dispatch-trim-previous data-dispatch-edge="end"><div class="wrap"><div class="content-card">
 <h2>Normaltown, Athens, GA</h2>
 <p>Normaltown runs along Prince Avenue and its side streets, west of downtown Athens. The name comes from the State Normal School, a teachers college founded in 1891. The former school grounds are now the UGA Health Sciences Campus.</p><p>Local guides describe the area as older houses mixed with local shops, restaurants, and small businesses. Because homes and businesses sit side by side, a plumbing call here can mean a house, a storefront, or both on one block.</p>
 </div></div></section>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
-<section class="section" style="padding-top:0;"><div class="wrap"><div class="content-card">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-trim-top><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
+<section class="section" style="padding-top:0;" data-dispatch-edge="start"><div class="wrap"><div class="content-card">
 <h2>Plumbing help for older houses on Prince Avenue side streets</h2>
 <p>Older houses are not all the same inside. We do not assume what is behind the wall based on the year a house was built. We look at the pipe that is actually there, and then we tell you what we found and what your options are.</p><p>The calls that fit a neighborhood like this are the ordinary ones. A slow kitchen drain, a toilet that keeps running, a faucet that drips, a water heater that no longer keeps up, or a stain that suggests a leak. Describe what you see and dispatch will tell you how we would approach it.</p>
 </div></div></section>

@@ -164,6 +164,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -227,7 +245,7 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </section>
 <div class="wrap twocol">
 <article>
-<section class="section" style="padding-top:0;">
+<section class="section" style="padding-top:0;" data-dispatch-trim-previous data-dispatch-edge="end">
 <div class="wrap">
 <div class="content-card">
 <h2>Why older Athens kitchens see this often</h2>
@@ -237,7 +255,7 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </section>
 
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-trim-top><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
 <h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
 <p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
